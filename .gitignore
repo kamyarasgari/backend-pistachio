@@ -1,0 +1,14 @@
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+frontend/node_modules/
+frontend/dist/
+.tools/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
